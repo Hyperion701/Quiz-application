@@ -1,0 +1,197 @@
+.light {
+    --mainbg: #f9f2f2;
+    --itbg: #2ab0ca;
+    --option: #ececf3;
+    --text: #010101;
+    --accent: #090909;
+    --border: #eaeaf4;
+}
+
+.dark {
+    --mainbg: #eee4e4;
+    --itbg: #51e910;
+    --option: #f3ecec;
+    --text: #f40101;
+    --accent: #9156ff;
+    --border: #e5e7eb;
+}
+
+
+body {
+    background-color: var(--mainbg);
+    color: var(--text);
+    margin: 0;
+    padding: 0;
+}
+
+#navbar {
+    background-color: var(--itbg);
+    color: var(--accent);
+    padding: 16px 36px;
+    font-size: 4vh;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.card {
+    width: 75%;
+    background-color: var(--itbg);
+    border-radius: 16px;
+
+}
+
+svg {
+    display: grid;
+    place-items: center;
+}
+
+.cardcontainer {
+    width: 100%;
+    padding: 40px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    padding: 40px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tbcont {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    border-bottom: 1px solid var(--border);
+}
+
+.input-section {
+    width: 75%;
+    padding: 0%;
+    margin-bottom: 24px;
+}
+
+.input-group {
+    display: flex;
+    gap: 5%;
+}
+
+.todo-input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    font-size: 1.5rem;
+    transition: border-color 0.3s;
+    box-sizing: border-box;
+    color: var(--accent);
+    font-family: vladfont;
+    font-weight: 900;
+}
+
+.todo-input:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+.headcont {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 1vw;
+    padding: 0 16px;
+}
+
+.card-title {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: left;
+    width: 80%;
+    margin: 20px 0;
+}
+
+.card-body {
+    padding: 30px 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.btn-primary {
+    background-color: var(--accent);
+    color: var(--itbg);
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+p {
+    margin: 0;
+    padding: 0;
+}
+
+.card-text {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 32px;
+}
+
+.hidden {
+    display: none;
+}
+
+.stb {
+    height: 7vh;
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    font-size: 1.5rem;
+    transition: border-color 0.3s;
+    box-sizing: border-box;
+    color: var(--accent);
+    font-family: vladfont;
+    font-weight: 900;
+}
+
+.answ {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-left: 16px;
+    margin-bottom: 28px;
+}
+
+.calign {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+button {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    outline: none;
+    height: 100%;
+    width: 48px;
+    display: grid;
+    place-items: center;
+}
+
+.q3im {
+    width: 90%;
+    max-width: 600px;
+}
+
